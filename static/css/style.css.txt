@@ -1,0 +1,5 @@
+body { background: #f7f8fb; }
+.navbar-brand { letter-spacing: 0.3px; }
+.card { border-radius: 18px; }
+.btn-primary { border-radius: 12px; }
+.badge { border-radius: 999px; padding: 8px 12px; }
